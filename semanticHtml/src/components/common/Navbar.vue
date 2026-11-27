@@ -1,12 +1,23 @@
+<script setup>
+import { Sun, Moon } from 'lucide-vue-next'
+const dark = defineModel('dark', { type: Boolean, default: true })
+</script>
 <template>
 <header class="navbar fixed-top">
     <div class="container-fluid">
       <RouterLink class="navbar-brand" to="/">HTML semântico</RouterLink>
-        <div class="form-check form-switch">
-        <label class="form-check-label" for="flexSwitchCheckDefault">Default switch checkbox input</label>
-        <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
-        <label class="form-check-label" for="flexSwitchCheckDefault">Default switch checkbox input</label>
-        </div>
+      <div class="d-flex align-items-center gap-2">
+      <Sun :size="18" aria-hidden="true" />
+      <div class="form-check form-switch">
+        <input class="form-check-input"
+          type="checkbox"
+          role="switch"
+          id="theme-toggle"
+          v-model="dark"
+          aria-label="Tema escuro">
+      </div>
+      <Moon :size="18" aria-hidden="true" />
+      </div>    
     </div>
   </header>
 </template>

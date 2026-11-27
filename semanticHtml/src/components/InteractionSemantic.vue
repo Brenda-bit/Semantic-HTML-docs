@@ -53,7 +53,7 @@
 
                     Veja o exemplo:
 
-                     <input type="text" class="form-control mt-4" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1">
+                     <input type="text" class="form-control mt-4" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1" id="inputId">
     
                 </dd>
     
@@ -143,9 +143,11 @@
     
                     Representa o progresso de uma tarefa em andamento (dinâmica), como um upload ou carregamento. Veja um exemplo abaixo:
                     <section class="mt-4">
-                        <progress class="progress">
-                        <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 75%">
-                        </div>
+                        <progress>
+                            <div class="progress">
+                                <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 75%">
+                                </div>
+                            </div>
                         </progress>
                     </section>
                 </dd>

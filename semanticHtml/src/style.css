@@ -3,7 +3,7 @@ body {
 }
 .css-theme-light {
    --color-background: #EAF3FA;
-    --color-surface: #FFFFFF;
+    --color-surface: #EAF3FA;
     --color-surface-secondary: #D5E6F4;
     --color-primary: #8BB8DD;
     --color-accent: #7771B5;
@@ -97,4 +97,29 @@ dl dd {
   margin-left: 0;
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--bs-border-color);
+}
+.css-theme-light .img-dark  { display: none; }
+
+.css-theme-dark .img-light  { display: none; }
+
+.form-control
+{
+      background-color: var(--color-primary);
+      border-color: var(--color-primary);
+      color: var(--color-text);
+}
+.form-control::placeholder { color: var(--color-text); }
+
+.form-control:focus
+{
+      background-color: var(--color-primary);
+      border-color: var(--color-primary);
+      color: var(--color-text);
+}
+
+.table {
+  --bs-table-color: var(--color-text);
+  --bs-table-bg: var(--color-surface-secondary);
+  --bs-table-hover-color: var(--color-text);
+  --bs-table-border-color: var(--color-text);
 }

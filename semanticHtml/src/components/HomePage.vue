@@ -18,7 +18,8 @@
       Abaixo, poderás ver de forma visual um bom exemplo de uso de como se deve utilizar e organizar sua página de forma semânticamente:
     </p>
     <figure>
-        <img src="../assets/LogoLight.png" alt="Diagrama da estrutura de uma página HTML semântica">
+        <img class="img-light" src="../assets/LogoLight.png" alt="Diagrama da estrutura de uma página HTML semântica">
+        <img class="img-dark" src="../assets/LogoDark.png" alt="Diagrama da estrutura de uma página HTML semântica">
         <figcaption>
         <p>
             Exemplo de organização semântica de uma página web:
@@ -51,4 +52,5 @@ figure img {
 figcaption {
   text-align: left;    
 }
+
 </style>
