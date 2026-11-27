@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+}
+.css-theme-light {
+   --color-background: #EAF3FA;
+    --color-surface: #FFFFFF;
+    --color-surface-secondary: #D5E6F4;
+    --color-primary: #8BB8DD;
+    --color-accent: #7771B5;
+    --color-dt: #6e67aa;
+    --color-text: #404f60;
+    --color-text-secondary: #52677D;
+    --color-border: #C4D7E8;
+    --color-title: #534d8f;
+}
+
+.css-theme-dark {
+    --color-background: #222839;
+    --color-surface: #222839;
+    --color-surface-secondary: #303954;
+    --color-primary: #414768;
+    --color-accent: #847fc3;
+    --color-dt: #6e67aa;
+    --color-text: #F0F0F8;
+    --color-text-secondary: #B2BAD0;
+    --color-border: #414B68;
+    --color-title: #C0BAF0;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+.navbar {
+  background-color: var(--color-primary);
+  color: var(--color-text);
+  border-radius: var(--radius);
+}
+.navbar .navbar-brand { color: var(--color-text); font-weight: 600; }
+
+.sidebar {
+  background-color: var(--color-surface-secondary);
+  color: var(--color-text);
+}
+.sidebar .nav-link { color: var(--color-text); }
+.sidebar .nav-link:hover { color: var(--color-accent); }
+
+.content {
+  border-radius: var(--radius);
+}
+
+article,
+section,
+.list-group-item {
+  background-color: var(--color-surface);
+}
+
+article h2, article h3, article h4, article h1,
+section h2, section h3, section h4,
+.list-group-item h4 {
+  color: var(--color-accent) !important;
+}
+small, figcaption { color: var(--color-text-secondary); }
+button {
+  background-color: var(--color-accent);
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+}
+p {
+  color: var(--color-text);
+}
+
+h2 {
+   color: var(--color-title);
+}
+
+main,
+.content {
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+ 
+#text{
+  color: var(--color-text);
+}
+
+dl dt {
+  font-weight: 600;
+  margin-top: 1rem;
+  color: var(--color-dt);
+}
+
+dl dd {
+  margin-left: 0;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
